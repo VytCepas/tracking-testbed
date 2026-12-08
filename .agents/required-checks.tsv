@@ -1,0 +1,3 @@
+# required-checks.tsv — the checks a PR must pass before an unattended merge, read from the default branch.
+# repo<TAB>check name, exactly as `gh pr checks` prints it. Every other check that reports is judged too.
+VytCepas/tracking-testbed	test
